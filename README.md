@@ -1,1 +1,1 @@
-# laba3.1
+# laboratorna3.1
